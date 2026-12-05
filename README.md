@@ -1,4 +1,4 @@
-# profil discord card for your web
+#   PROFIL DISCORD CARD CUSTOM
 
 use it if u want
 
